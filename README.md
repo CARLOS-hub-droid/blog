@@ -1,0 +1,2 @@
+# blog
+Deep learning FFNN
